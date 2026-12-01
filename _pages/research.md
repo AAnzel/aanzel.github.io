@@ -20,6 +20,12 @@ My main research thesis is that computer science methods will profoundly acceler
 
 ## Selected events
 
+2027
+{:.archive_subtitle_new}
+
+*  EMBO/EMBL Symposium AI and Biology Workshop, Measuring Dual-Use Potential and Uplift with the help of BioAI Risk Proxies. Heidelberg, 
+Germany. (organizer)
+{:.medium-text}
 
 2026
 {:.archive_subtitle_new}
