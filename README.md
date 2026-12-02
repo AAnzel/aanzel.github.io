@@ -1,6 +1,8 @@
 How to run:
 
 ```sh
+bundle config set --local path vendor/bundle
+
 sudo bundle update
 sudo bundle install
 bundle exec jekyll build
